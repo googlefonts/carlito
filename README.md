@@ -15,6 +15,7 @@ How these sources were checked against the released fonts (the tools, this famil
 These sources rebuild the fonts Google Fonts ships, except for the following, which were reviewed and deliberately left as they are:
 
 - The released fonts are hinted (TrueType instructions). These sources carry no TrueType instructions, so the build is hinted by ttfautohint: the outlines, spacing and layout are the releases', its rendering at small sizes under a TrueType interpreter is not. Hinting is not compared by the gates.
+- The released Regular and Bold draw Ậ Ệ Ộ (U+1EAC, U+1EC6, U+1ED8) without the circumflex. These sources add it, in the position it has in Â Ê Ô.
 
 ## Original README
 

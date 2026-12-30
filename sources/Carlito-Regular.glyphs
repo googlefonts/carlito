@@ -137728,6 +137728,11 @@ ref = uni0041;
 },
 {
 alignment = -1;
+pos = (123,-77);
+ref = glyph00175;
+},
+{
+alignment = -1;
 pos = (28,7);
 ref = glyph00485;
 }
@@ -140438,6 +140443,11 @@ ref = glyph02781;
 {
 alignment = -1;
 ref = uni0045;
+},
+{
+alignment = -1;
+pos = (89,-78);
+ref = glyph00175;
 },
 {
 alignment = -1;
@@ -144720,6 +144730,11 @@ ref = glyph02781;
 {
 alignment = -1;
 ref = uni004F;
+},
+{
+alignment = -1;
+pos = (209,-77);
+ref = glyph00175;
 },
 {
 alignment = -1;
